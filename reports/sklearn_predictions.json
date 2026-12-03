@@ -1,0 +1,2526 @@
+[
+  {
+    "actual": 150000.0,
+    "predicted": 179830.3125
+  },
+  {
+    "actual": 950000.0,
+    "predicted": 917767.875
+  },
+  {
+    "actual": 866000.0,
+    "predicted": 837843.875
+  },
+  {
+    "actual": 348000.0,
+    "predicted": 301437.71875
+  },
+  {
+    "actual": 170000.0,
+    "predicted": 190743.859375
+  },
+  {
+    "actual": 387000.0,
+    "predicted": 395900.03125
+  },
+  {
+    "actual": 465000.0,
+    "predicted": 407213.0
+  },
+  {
+    "actual": 818000.0,
+    "predicted": 1016852.125
+  },
+  {
+    "actual": 597000.0,
+    "predicted": 506015.53125
+  },
+  {
+    "actual": 825000.0,
+    "predicted": 763555.0
+  },
+  {
+    "actual": 731000.0,
+    "predicted": 807179.8125
+  },
+  {
+    "actual": 348000.0,
+    "predicted": 340669.25
+  },
+  {
+    "actual": 928000.0,
+    "predicted": 980243.875
+  },
+  {
+    "actual": 464000.0,
+    "predicted": 447221.0625
+  },
+  {
+    "actual": 133000.0,
+    "predicted": 172356.515625
+  },
+  {
+    "actual": 346000.0,
+    "predicted": 347292.8125
+  },
+  {
+    "actual": 291000.0,
+    "predicted": 306935.9375
+  },
+  {
+    "actual": 184000.0,
+    "predicted": 175168.1875
+  },
+  {
+    "actual": 799000.0,
+    "predicted": 802371.5625
+  },
+  {
+    "actual": 220000.0,
+    "predicted": 265012.53125
+  },
+  {
+    "actual": 192000.0,
+    "predicted": 202040.828125
+  },
+  {
+    "actual": 348000.0,
+    "predicted": 429820.46875
+  },
+  {
+    "actual": 239000.0,
+    "predicted": 256303.671875
+  },
+  {
+    "actual": 3400000.0,
+    "predicted": 3371071.75
+  },
+  {
+    "actual": 330000.0,
+    "predicted": 146172.625
+  },
+  {
+    "actual": 297000.0,
+    "predicted": 338582.53125
+  },
+  {
+    "actual": 688000.0,
+    "predicted": 584984.75
+  },
+  {
+    "actual": 1400000.0,
+    "predicted": 1361894.75
+  },
+  {
+    "actual": 808000.0,
+    "predicted": 832618.75
+  },
+  {
+    "actual": 742000.0,
+    "predicted": 886912.5
+  },
+  {
+    "actual": 423000.0,
+    "predicted": 503291.625
+  },
+  {
+    "actual": 790000.0,
+    "predicted": 730731.1875
+  },
+  {
+    "actual": 732000.0,
+    "predicted": 715970.5625
+  },
+  {
+    "actual": 505000.0,
+    "predicted": 471809.59375
+  },
+  {
+    "actual": 259000.0,
+    "predicted": 374635.78125
+  },
+  {
+    "actual": 674000.0,
+    "predicted": 615814.0
+  },
+  {
+    "actual": 960000.0,
+    "predicted": 746947.375
+  },
+  {
+    "actual": 1207000.0,
+    "predicted": 921219.6875
+  },
+  {
+    "actual": 2220000.0,
+    "predicted": 1994356.25
+  },
+  {
+    "actual": 443000.0,
+    "predicted": 480631.875
+  },
+  {
+    "actual": 498000.0,
+    "predicted": 443905.15625
+  },
+  {
+    "actual": 686000.0,
+    "predicted": 761018.75
+  },
+  {
+    "actual": 373000.0,
+    "predicted": 372444.75
+  },
+  {
+    "actual": 281000.0,
+    "predicted": 228252.1875
+  },
+  {
+    "actual": 380000.0,
+    "predicted": 714398.5625
+  },
+  {
+    "actual": 338000.0,
+    "predicted": 368108.40625
+  },
+  {
+    "actual": 150000.0,
+    "predicted": 200136.765625
+  },
+  {
+    "actual": 479000.0,
+    "predicted": 437259.3125
+  },
+  {
+    "actual": 473000.0,
+    "predicted": 503425.0
+  },
+  {
+    "actual": 875000.0,
+    "predicted": 852959.8125
+  },
+  {
+    "actual": 519000.0,
+    "predicted": 526546.8125
+  },
+  {
+    "actual": 317000.0,
+    "predicted": 336996.71875
+  },
+  {
+    "actual": 441000.0,
+    "predicted": 479565.03125
+  },
+  {
+    "actual": 285000.0,
+    "predicted": 305190.90625
+  },
+  {
+    "actual": 752000.0,
+    "predicted": 984989.5
+  },
+  {
+    "actual": 645000.0,
+    "predicted": 690610.6875
+  },
+  {
+    "actual": 1560000.0,
+    "predicted": 1322403.5
+  },
+  {
+    "actual": 664000.0,
+    "predicted": 604245.3125
+  },
+  {
+    "actual": 110000.0,
+    "predicted": 143140.296875
+  },
+  {
+    "actual": 765000.0,
+    "predicted": 641349.0625
+  },
+  {
+    "actual": 801000.0,
+    "predicted": 719257.9375
+  },
+  {
+    "actual": 329000.0,
+    "predicted": 306160.21875
+  },
+  {
+    "actual": 479000.0,
+    "predicted": 429386.09375
+  },
+  {
+    "actual": 654000.0,
+    "predicted": 585030.375
+  },
+  {
+    "actual": 782000.0,
+    "predicted": 611000.875
+  },
+  {
+    "actual": 344000.0,
+    "predicted": 486619.6875
+  },
+  {
+    "actual": 2000000.0,
+    "predicted": 1560742.125
+  },
+  {
+    "actual": 334000.0,
+    "predicted": 352266.4375
+  },
+  {
+    "actual": 243000.0,
+    "predicted": 232355.3125
+  },
+  {
+    "actual": 417000.0,
+    "predicted": 406491.40625
+  },
+  {
+    "actual": 558000.0,
+    "predicted": 756197.3125
+  },
+  {
+    "actual": 173000.0,
+    "predicted": 169382.234375
+  },
+  {
+    "actual": 429000.0,
+    "predicted": 430973.375
+  },
+  {
+    "actual": 1425000.0,
+    "predicted": 1147514.0
+  },
+  {
+    "actual": 542000.0,
+    "predicted": 595158.875
+  },
+  {
+    "actual": 416000.0,
+    "predicted": 435873.59375
+  },
+  {
+    "actual": 379000.0,
+    "predicted": 369257.5625
+  },
+  {
+    "actual": 348000.0,
+    "predicted": 363829.0625
+  },
+  {
+    "actual": 451000.0,
+    "predicted": 480730.1875
+  },
+  {
+    "actual": 2600000.0,
+    "predicted": 2568469.0
+  },
+  {
+    "actual": 451000.0,
+    "predicted": 465286.9375
+  },
+  {
+    "actual": 505000.0,
+    "predicted": 597585.8125
+  },
+  {
+    "actual": 1575000.0,
+    "predicted": 1825191.75
+  },
+  {
+    "actual": 350000.0,
+    "predicted": 432525.78125
+  },
+  {
+    "actual": 558000.0,
+    "predicted": 748393.25
+  },
+  {
+    "actual": 150000.0,
+    "predicted": 177881.578125
+  },
+  {
+    "actual": 220000.0,
+    "predicted": 302334.09375
+  },
+  {
+    "actual": 790000.0,
+    "predicted": 737797.625
+  },
+  {
+    "actual": 680000.0,
+    "predicted": 748098.4375
+  },
+  {
+    "actual": 4457000.0,
+    "predicted": 4359710.0
+  },
+  {
+    "actual": 565000.0,
+    "predicted": 782407.875
+  },
+  {
+    "actual": 267000.0,
+    "predicted": 244335.078125
+  },
+  {
+    "actual": 1112000.0,
+    "predicted": 921253.4375
+  },
+  {
+    "actual": 269000.0,
+    "predicted": 265702.25
+  },
+  {
+    "actual": 203000.0,
+    "predicted": 199583.125
+  },
+  {
+    "actual": 463000.0,
+    "predicted": 466373.34375
+  },
+  {
+    "actual": 193000.0,
+    "predicted": 178291.296875
+  },
+  {
+    "actual": 800000.0,
+    "predicted": 759992.5
+  },
+  {
+    "actual": 1010000.0,
+    "predicted": 997259.9375
+  },
+  {
+    "actual": 461000.0,
+    "predicted": 467250.1875
+  },
+  {
+    "actual": 170000.0,
+    "predicted": 244385.265625
+  },
+  {
+    "actual": 510000.0,
+    "predicted": 558310.125
+  },
+  {
+    "actual": 349000.0,
+    "predicted": 372967.59375
+  },
+  {
+    "actual": 361000.0,
+    "predicted": 424634.59375
+  },
+  {
+    "actual": 414000.0,
+    "predicted": 374558.375
+  },
+  {
+    "actual": 890000.0,
+    "predicted": 1320446.75
+  },
+  {
+    "actual": 500000.0,
+    "predicted": 466655.9375
+  },
+  {
+    "actual": 611000.0,
+    "predicted": 494424.875
+  },
+  {
+    "actual": 939000.0,
+    "predicted": 1223283.75
+  },
+  {
+    "actual": 520000.0,
+    "predicted": 452522.8125
+  },
+  {
+    "actual": 907000.0,
+    "predicted": 738777.9375
+  },
+  {
+    "actual": 459000.0,
+    "predicted": 469824.65625
+  },
+  {
+    "actual": 829000.0,
+    "predicted": 912306.4375
+  },
+  {
+    "actual": 263000.0,
+    "predicted": 281173.625
+  },
+  {
+    "actual": 211000.0,
+    "predicted": 332471.375
+  },
+  {
+    "actual": 515000.0,
+    "predicted": 558662.25
+  },
+  {
+    "actual": 206000.0,
+    "predicted": 170259.453125
+  },
+  {
+    "actual": 352000.0,
+    "predicted": 328407.15625
+  },
+  {
+    "actual": 355000.0,
+    "predicted": 416456.375
+  },
+  {
+    "actual": 380000.0,
+    "predicted": 395041.6875
+  },
+  {
+    "actual": 336000.0,
+    "predicted": 320052.5
+  },
+  {
+    "actual": 461000.0,
+    "predicted": 469217.96875
+  },
+  {
+    "actual": 691000.0,
+    "predicted": 702843.75
+  },
+  {
+    "actual": 559000.0,
+    "predicted": 535305.25
+  },
+  {
+    "actual": 280000.0,
+    "predicted": 290159.03125
+  },
+  {
+    "actual": 632000.0,
+    "predicted": 562741.3125
+  },
+  {
+    "actual": 990000.0,
+    "predicted": 2267362.75
+  },
+  {
+    "actual": 999000.0,
+    "predicted": 861584.4375
+  },
+  {
+    "actual": 534000.0,
+    "predicted": 420629.4375
+  },
+  {
+    "actual": 187000.0,
+    "predicted": 157126.1875
+  },
+  {
+    "actual": 380000.0,
+    "predicted": 465752.6875
+  },
+  {
+    "actual": 382000.0,
+    "predicted": 340626.96875
+  },
+  {
+    "actual": 1730000.0,
+    "predicted": 1778852.0
+  },
+  {
+    "actual": 187000.0,
+    "predicted": 197571.296875
+  },
+  {
+    "actual": 1470000.0,
+    "predicted": 1357635.375
+  },
+  {
+    "actual": 312000.0,
+    "predicted": 380120.5
+  },
+  {
+    "actual": 820000.0,
+    "predicted": 906989.125
+  },
+  {
+    "actual": 769000.0,
+    "predicted": 794381.25
+  },
+  {
+    "actual": 236000.0,
+    "predicted": 247711.203125
+  },
+  {
+    "actual": 374000.0,
+    "predicted": 439198.59375
+  },
+  {
+    "actual": 605000.0,
+    "predicted": 541241.625
+  },
+  {
+    "actual": 345000.0,
+    "predicted": 302979.6875
+  },
+  {
+    "actual": 150000.0,
+    "predicted": 154618.453125
+  },
+  {
+    "actual": 168000.0,
+    "predicted": 252114.0625
+  },
+  {
+    "actual": 198000.0,
+    "predicted": 197558.484375
+  },
+  {
+    "actual": 415000.0,
+    "predicted": 403296.46875
+  },
+  {
+    "actual": 564000.0,
+    "predicted": 557850.0
+  },
+  {
+    "actual": 310000.0,
+    "predicted": 399874.625
+  },
+  {
+    "actual": 2300000.0,
+    "predicted": 2196213.5
+  },
+  {
+    "actual": 129000.0,
+    "predicted": 126620.5546875
+  },
+  {
+    "actual": 150000.0,
+    "predicted": 197703.03125
+  },
+  {
+    "actual": 1264000.0,
+    "predicted": 1072343.625
+  },
+  {
+    "actual": 446000.0,
+    "predicted": 448183.78125
+  },
+  {
+    "actual": 305000.0,
+    "predicted": 248330.859375
+  },
+  {
+    "actual": 755000.0,
+    "predicted": 704120.9375
+  },
+  {
+    "actual": 153000.0,
+    "predicted": 145696.546875
+  },
+  {
+    "actual": 479000.0,
+    "predicted": 428356.28125
+  },
+  {
+    "actual": 667000.0,
+    "predicted": 739747.0625
+  },
+  {
+    "actual": 404000.0,
+    "predicted": 249749.703125
+  },
+  {
+    "actual": 1150000.0,
+    "predicted": 937655.875
+  },
+  {
+    "actual": 106000.0,
+    "predicted": 109384.5546875
+  },
+  {
+    "actual": 200000.0,
+    "predicted": 195737.9375
+  },
+  {
+    "actual": 377000.0,
+    "predicted": 516148.625
+  },
+  {
+    "actual": 1060000.0,
+    "predicted": 1015540.1875
+  },
+  {
+    "actual": 83000.0,
+    "predicted": 90221.1171875
+  },
+  {
+    "actual": 552000.0,
+    "predicted": 668843.25
+  },
+  {
+    "actual": 269000.0,
+    "predicted": 251600.0625
+  },
+  {
+    "actual": 750000.0,
+    "predicted": 594736.0625
+  },
+  {
+    "actual": 386000.0,
+    "predicted": 476032.53125
+  },
+  {
+    "actual": 426000.0,
+    "predicted": 459250.0625
+  },
+  {
+    "actual": 275000.0,
+    "predicted": 271063.0
+  },
+  {
+    "actual": 968000.0,
+    "predicted": 714846.125
+  },
+  {
+    "actual": 97000.0,
+    "predicted": 117955.4375
+  },
+  {
+    "actual": 329000.0,
+    "predicted": 290534.90625
+  },
+  {
+    "actual": 850000.0,
+    "predicted": 787376.3125
+  },
+  {
+    "actual": 116000.0,
+    "predicted": 217401.5625
+  },
+  {
+    "actual": 500000.0,
+    "predicted": 479217.21875
+  },
+  {
+    "actual": 163000.0,
+    "predicted": 211583.53125
+  },
+  {
+    "actual": 450000.0,
+    "predicted": 398272.0
+  },
+  {
+    "actual": 445000.0,
+    "predicted": 529197.125
+  },
+  {
+    "actual": 202000.0,
+    "predicted": 240993.765625
+  },
+  {
+    "actual": 220000.0,
+    "predicted": 192507.515625
+  },
+  {
+    "actual": 1046000.0,
+    "predicted": 972332.75
+  },
+  {
+    "actual": 999000.0,
+    "predicted": 878881.8125
+  },
+  {
+    "actual": 478000.0,
+    "predicted": 694160.1875
+  },
+  {
+    "actual": 418000.0,
+    "predicted": 408069.15625
+  },
+  {
+    "actual": 199000.0,
+    "predicted": 187363.15625
+  },
+  {
+    "actual": 178000.0,
+    "predicted": 217579.234375
+  },
+  {
+    "actual": 1448000.0,
+    "predicted": 995366.125
+  },
+  {
+    "actual": 1019000.0,
+    "predicted": 1006026.9375
+  },
+  {
+    "actual": 286000.0,
+    "predicted": 328423.34375
+  },
+  {
+    "actual": 419000.0,
+    "predicted": 435280.875
+  },
+  {
+    "actual": 296000.0,
+    "predicted": 284367.25
+  },
+  {
+    "actual": 385000.0,
+    "predicted": 414731.65625
+  },
+  {
+    "actual": 400000.0,
+    "predicted": 378474.84375
+  },
+  {
+    "actual": 580000.0,
+    "predicted": 641877.5625
+  },
+  {
+    "actual": 446000.0,
+    "predicted": 473904.21875
+  },
+  {
+    "actual": 145000.0,
+    "predicted": 154011.84375
+  },
+  {
+    "actual": 483000.0,
+    "predicted": 562156.0625
+  },
+  {
+    "actual": 510000.0,
+    "predicted": 606793.125
+  },
+  {
+    "actual": 947000.0,
+    "predicted": 808381.625
+  },
+  {
+    "actual": 255000.0,
+    "predicted": 288577.34375
+  },
+  {
+    "actual": 590000.0,
+    "predicted": 610286.3125
+  },
+  {
+    "actual": 652000.0,
+    "predicted": 616649.5
+  },
+  {
+    "actual": 267000.0,
+    "predicted": 308351.46875
+  },
+  {
+    "actual": 918000.0,
+    "predicted": 939618.3125
+  },
+  {
+    "actual": 237000.0,
+    "predicted": 220173.90625
+  },
+  {
+    "actual": 520000.0,
+    "predicted": 518195.5
+  },
+  {
+    "actual": 515000.0,
+    "predicted": 429013.28125
+  },
+  {
+    "actual": 960000.0,
+    "predicted": 988482.0
+  },
+  {
+    "actual": 510000.0,
+    "predicted": 420037.25
+  },
+  {
+    "actual": 1170000.0,
+    "predicted": 1153956.75
+  },
+  {
+    "actual": 415000.0,
+    "predicted": 471063.625
+  },
+  {
+    "actual": 636000.0,
+    "predicted": 604467.5
+  },
+  {
+    "actual": 314000.0,
+    "predicted": 330610.8125
+  },
+  {
+    "actual": 602000.0,
+    "predicted": 569140.0625
+  },
+  {
+    "actual": 562000.0,
+    "predicted": 463930.0625
+  },
+  {
+    "actual": 1060000.0,
+    "predicted": 805817.3125
+  },
+  {
+    "actual": 261000.0,
+    "predicted": 277719.75
+  },
+  {
+    "actual": 719000.0,
+    "predicted": 793083.0625
+  },
+  {
+    "actual": 158000.0,
+    "predicted": 225555.9375
+  },
+  {
+    "actual": 857000.0,
+    "predicted": 811814.8125
+  },
+  {
+    "actual": 779000.0,
+    "predicted": 1162300.75
+  },
+  {
+    "actual": 351000.0,
+    "predicted": 352859.28125
+  },
+  {
+    "actual": 413000.0,
+    "predicted": 424604.125
+  },
+  {
+    "actual": 7799000.0,
+    "predicted": 6202868.5
+  },
+  {
+    "actual": 519000.0,
+    "predicted": 402869.9375
+  },
+  {
+    "actual": 245000.0,
+    "predicted": 276422.65625
+  },
+  {
+    "actual": 469000.0,
+    "predicted": 457378.96875
+  },
+  {
+    "actual": 1032000.0,
+    "predicted": 1132805.875
+  },
+  {
+    "actual": 255000.0,
+    "predicted": 290718.84375
+  },
+  {
+    "actual": 315000.0,
+    "predicted": 360584.03125
+  },
+  {
+    "actual": 285000.0,
+    "predicted": 359868.0625
+  },
+  {
+    "actual": 420000.0,
+    "predicted": 423020.09375
+  },
+  {
+    "actual": 302000.0,
+    "predicted": 320723.75
+  },
+  {
+    "actual": 390000.0,
+    "predicted": 385607.15625
+  },
+  {
+    "actual": 1335000.0,
+    "predicted": 1527360.625
+  },
+  {
+    "actual": 1210000.0,
+    "predicted": 735207.375
+  },
+  {
+    "actual": 237000.0,
+    "predicted": 242541.703125
+  },
+  {
+    "actual": 260000.0,
+    "predicted": 322163.0
+  },
+  {
+    "actual": 196000.0,
+    "predicted": 187363.15625
+  },
+  {
+    "actual": 396000.0,
+    "predicted": 368951.15625
+  },
+  {
+    "actual": 326000.0,
+    "predicted": 278478.1875
+  },
+  {
+    "actual": 84000.0,
+    "predicted": 124401.6328125
+  },
+  {
+    "actual": 355000.0,
+    "predicted": 394608.03125
+  },
+  {
+    "actual": 319000.0,
+    "predicted": 349888.90625
+  },
+  {
+    "actual": 765000.0,
+    "predicted": 815335.25
+  },
+  {
+    "actual": 643000.0,
+    "predicted": 457596.71875
+  },
+  {
+    "actual": 425000.0,
+    "predicted": 471542.375
+  },
+  {
+    "actual": 409000.0,
+    "predicted": 438680.5
+  },
+  {
+    "actual": 425000.0,
+    "predicted": 391626.9375
+  },
+  {
+    "actual": 892000.0,
+    "predicted": 873490.875
+  },
+  {
+    "actual": 281000.0,
+    "predicted": 295210.5
+  },
+  {
+    "actual": 143000.0,
+    "predicted": 197703.03125
+  },
+  {
+    "actual": 303000.0,
+    "predicted": 289667.65625
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 369194.125
+  },
+  {
+    "actual": 128000.0,
+    "predicted": 188878.0625
+  },
+  {
+    "actual": 140000.0,
+    "predicted": 197289.375
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 325141.625
+  },
+  {
+    "actual": 950000.0,
+    "predicted": 1023387.625
+  },
+  {
+    "actual": 1850000.0,
+    "predicted": 1852746.75
+  },
+  {
+    "actual": 915000.0,
+    "predicted": 891093.25
+  },
+  {
+    "actual": 608000.0,
+    "predicted": 533334.0625
+  },
+  {
+    "actual": 1080000.0,
+    "predicted": 1222421.0
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 241869.15625
+  },
+  {
+    "actual": 282000.0,
+    "predicted": 279382.0
+  },
+  {
+    "actual": 263000.0,
+    "predicted": 232876.609375
+  },
+  {
+    "actual": 441000.0,
+    "predicted": 450584.375
+  },
+  {
+    "actual": 656000.0,
+    "predicted": 652558.875
+  },
+  {
+    "actual": 2350000.0,
+    "predicted": 2220080.75
+  },
+  {
+    "actual": 290000.0,
+    "predicted": 253010.5625
+  },
+  {
+    "actual": 308000.0,
+    "predicted": 228922.09375
+  },
+  {
+    "actual": 661000.0,
+    "predicted": 734562.3125
+  },
+  {
+    "actual": 414000.0,
+    "predicted": 540709.8125
+  },
+  {
+    "actual": 387000.0,
+    "predicted": 430391.625
+  },
+  {
+    "actual": 597000.0,
+    "predicted": 627736.125
+  },
+  {
+    "actual": 453000.0,
+    "predicted": 369094.9375
+  },
+  {
+    "actual": 525000.0,
+    "predicted": 407884.34375
+  },
+  {
+    "actual": 447000.0,
+    "predicted": 436971.9375
+  },
+  {
+    "actual": 805000.0,
+    "predicted": 820832.9375
+  },
+  {
+    "actual": 427000.0,
+    "predicted": 348126.875
+  },
+  {
+    "actual": 384000.0,
+    "predicted": 398496.5625
+  },
+  {
+    "actual": 661000.0,
+    "predicted": 379195.90625
+  },
+  {
+    "actual": 454000.0,
+    "predicted": 430965.5625
+  },
+  {
+    "actual": 836000.0,
+    "predicted": 1024283.875
+  },
+  {
+    "actual": 801000.0,
+    "predicted": 683103.4375
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 247224.3125
+  },
+  {
+    "actual": 133000.0,
+    "predicted": 159542.3125
+  },
+  {
+    "actual": 484000.0,
+    "predicted": 368430.78125
+  },
+  {
+    "actual": 830000.0,
+    "predicted": 671887.25
+  },
+  {
+    "actual": 670000.0,
+    "predicted": 644898.4375
+  },
+  {
+    "actual": 765000.0,
+    "predicted": 909777.125
+  },
+  {
+    "actual": 552000.0,
+    "predicted": 563182.875
+  },
+  {
+    "actual": 630000.0,
+    "predicted": 592851.375
+  },
+  {
+    "actual": 763000.0,
+    "predicted": 827556.75
+  },
+  {
+    "actual": 210000.0,
+    "predicted": 165304.890625
+  },
+  {
+    "actual": 323000.0,
+    "predicted": 288526.8125
+  },
+  {
+    "actual": 521000.0,
+    "predicted": 412236.84375
+  },
+  {
+    "actual": 381000.0,
+    "predicted": 495535.46875
+  },
+  {
+    "actual": 619000.0,
+    "predicted": 582098.4375
+  },
+  {
+    "actual": 458000.0,
+    "predicted": 458295.34375
+  },
+  {
+    "actual": 1055000.0,
+    "predicted": 1062820.375
+  },
+  {
+    "actual": 320000.0,
+    "predicted": 354205.25
+  },
+  {
+    "actual": 215000.0,
+    "predicted": 195828.25
+  },
+  {
+    "actual": 439000.0,
+    "predicted": 526391.5
+  },
+  {
+    "actual": 337000.0,
+    "predicted": 311508.78125
+  },
+  {
+    "actual": 256000.0,
+    "predicted": 229863.140625
+  },
+  {
+    "actual": 682000.0,
+    "predicted": 796679.5
+  },
+  {
+    "actual": 165000.0,
+    "predicted": 185415.640625
+  },
+  {
+    "actual": 204000.0,
+    "predicted": 310426.875
+  },
+  {
+    "actual": 322000.0,
+    "predicted": 312842.28125
+  },
+  {
+    "actual": 1111000.0,
+    "predicted": 1084395.0
+  },
+  {
+    "actual": 1183000.0,
+    "predicted": 1275828.875
+  },
+  {
+    "actual": 278000.0,
+    "predicted": 424994.09375
+  },
+  {
+    "actual": 298000.0,
+    "predicted": 341045.65625
+  },
+  {
+    "actual": 1050000.0,
+    "predicted": 1335311.25
+  },
+  {
+    "actual": 336000.0,
+    "predicted": 388644.28125
+  },
+  {
+    "actual": 578000.0,
+    "predicted": 697026.4375
+  },
+  {
+    "actual": 993000.0,
+    "predicted": 1427810.125
+  },
+  {
+    "actual": 559000.0,
+    "predicted": 591183.25
+  },
+  {
+    "actual": 266000.0,
+    "predicted": 244084.609375
+  },
+  {
+    "actual": 226000.0,
+    "predicted": 265956.28125
+  },
+  {
+    "actual": 380000.0,
+    "predicted": 423854.71875
+  },
+  {
+    "actual": 983000.0,
+    "predicted": 985036.6875
+  },
+  {
+    "actual": 453000.0,
+    "predicted": 404671.65625
+  },
+  {
+    "actual": 160000.0,
+    "predicted": 181965.90625
+  },
+  {
+    "actual": 582000.0,
+    "predicted": 555685.3125
+  },
+  {
+    "actual": 1228000.0,
+    "predicted": 940539.125
+  },
+  {
+    "actual": 297000.0,
+    "predicted": 366018.4375
+  },
+  {
+    "actual": 435000.0,
+    "predicted": 299782.8125
+  },
+  {
+    "actual": 695000.0,
+    "predicted": 861351.5625
+  },
+  {
+    "actual": 444000.0,
+    "predicted": 405750.03125
+  },
+  {
+    "actual": 973000.0,
+    "predicted": 821271.75
+  },
+  {
+    "actual": 1000000.0,
+    "predicted": 861472.75
+  },
+  {
+    "actual": 388000.0,
+    "predicted": 412158.34375
+  },
+  {
+    "actual": 272000.0,
+    "predicted": 282135.0
+  },
+  {
+    "actual": 698000.0,
+    "predicted": 623054.4375
+  },
+  {
+    "actual": 1300000.0,
+    "predicted": 1169130.5
+  },
+  {
+    "actual": 269000.0,
+    "predicted": 324811.96875
+  },
+  {
+    "actual": 632000.0,
+    "predicted": 1095854.625
+  },
+  {
+    "actual": 890000.0,
+    "predicted": 1011119.4375
+  },
+  {
+    "actual": 215000.0,
+    "predicted": 233457.703125
+  },
+  {
+    "actual": 245000.0,
+    "predicted": 263551.0625
+  },
+  {
+    "actual": 303000.0,
+    "predicted": 421131.5
+  },
+  {
+    "actual": 330000.0,
+    "predicted": 285556.15625
+  },
+  {
+    "actual": 765000.0,
+    "predicted": 650346.75
+  },
+  {
+    "actual": 193000.0,
+    "predicted": 212083.859375
+  },
+  {
+    "actual": 1330000.0,
+    "predicted": 1169130.5
+  },
+  {
+    "actual": 395000.0,
+    "predicted": 384880.75
+  },
+  {
+    "actual": 800000.0,
+    "predicted": 731106.375
+  },
+  {
+    "actual": 214000.0,
+    "predicted": 272818.9375
+  },
+  {
+    "actual": 470000.0,
+    "predicted": 504406.5625
+  },
+  {
+    "actual": 1120000.0,
+    "predicted": 952059.6875
+  },
+  {
+    "actual": 684000.0,
+    "predicted": 545505.9375
+  },
+  {
+    "actual": 875000.0,
+    "predicted": 807012.625
+  },
+  {
+    "actual": 282000.0,
+    "predicted": 239256.1875
+  },
+  {
+    "actual": 452000.0,
+    "predicted": 449211.875
+  },
+  {
+    "actual": 359000.0,
+    "predicted": 432549.1875
+  },
+  {
+    "actual": 78000.0,
+    "predicted": 135038.65625
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 399032.21875
+  },
+  {
+    "actual": 112000.0,
+    "predicted": 124557.9296875
+  },
+  {
+    "actual": 442000.0,
+    "predicted": 394770.21875
+  },
+  {
+    "actual": 400000.0,
+    "predicted": 421779.625
+  },
+  {
+    "actual": 886000.0,
+    "predicted": 873081.0625
+  },
+  {
+    "actual": 349000.0,
+    "predicted": 404216.75
+  },
+  {
+    "actual": 2190000.0,
+    "predicted": 1909898.375
+  },
+  {
+    "actual": 178000.0,
+    "predicted": 263192.4375
+  },
+  {
+    "actual": 364000.0,
+    "predicted": 350542.03125
+  },
+  {
+    "actual": 594000.0,
+    "predicted": 611524.0
+  },
+  {
+    "actual": 482000.0,
+    "predicted": 566763.25
+  },
+  {
+    "actual": 198000.0,
+    "predicted": 168840.40625
+  },
+  {
+    "actual": 422000.0,
+    "predicted": 352948.875
+  },
+  {
+    "actual": 550000.0,
+    "predicted": 466049.625
+  },
+  {
+    "actual": 453000.0,
+    "predicted": 436179.875
+  },
+  {
+    "actual": 630000.0,
+    "predicted": 603099.9375
+  },
+  {
+    "actual": 472000.0,
+    "predicted": 543340.1875
+  },
+  {
+    "actual": 261000.0,
+    "predicted": 272480.96875
+  },
+  {
+    "actual": 410000.0,
+    "predicted": 422192.03125
+  },
+  {
+    "actual": 549000.0,
+    "predicted": 542703.125
+  },
+  {
+    "actual": 381000.0,
+    "predicted": 451200.46875
+  },
+  {
+    "actual": 497000.0,
+    "predicted": 400746.90625
+  },
+  {
+    "actual": 264000.0,
+    "predicted": 268223.8125
+  },
+  {
+    "actual": 1137000.0,
+    "predicted": 1140735.375
+  },
+  {
+    "actual": 559000.0,
+    "predicted": 440442.90625
+  },
+  {
+    "actual": 451000.0,
+    "predicted": 493421.09375
+  },
+  {
+    "actual": 498000.0,
+    "predicted": 460709.8125
+  },
+  {
+    "actual": 1150000.0,
+    "predicted": 1121804.375
+  },
+  {
+    "actual": 3950000.0,
+    "predicted": 3890222.0
+  },
+  {
+    "actual": 148000.0,
+    "predicted": 259349.046875
+  },
+  {
+    "actual": 453000.0,
+    "predicted": 403584.3125
+  },
+  {
+    "actual": 1750000.0,
+    "predicted": 1454044.375
+  },
+  {
+    "actual": 1035000.0,
+    "predicted": 415795.375
+  },
+  {
+    "actual": 535000.0,
+    "predicted": 470657.28125
+  },
+  {
+    "actual": 845000.0,
+    "predicted": 872160.875
+  },
+  {
+    "actual": 536000.0,
+    "predicted": 458117.125
+  },
+  {
+    "actual": 392000.0,
+    "predicted": 398911.9375
+  },
+  {
+    "actual": 1176000.0,
+    "predicted": 902748.875
+  },
+  {
+    "actual": 330000.0,
+    "predicted": 336786.90625
+  },
+  {
+    "actual": 766000.0,
+    "predicted": 617235.125
+  },
+  {
+    "actual": 680000.0,
+    "predicted": 711755.375
+  },
+  {
+    "actual": 400000.0,
+    "predicted": 336634.375
+  },
+  {
+    "actual": 285000.0,
+    "predicted": 384419.125
+  },
+  {
+    "actual": 635000.0,
+    "predicted": 588611.75
+  },
+  {
+    "actual": 412000.0,
+    "predicted": 389395.0
+  },
+  {
+    "actual": 420000.0,
+    "predicted": 456994.34375
+  },
+  {
+    "actual": 1422000.0,
+    "predicted": 975560.5
+  },
+  {
+    "actual": 637000.0,
+    "predicted": 551586.4375
+  },
+  {
+    "actual": 191000.0,
+    "predicted": 199524.9375
+  },
+  {
+    "actual": 1325000.0,
+    "predicted": 1438822.625
+  },
+  {
+    "actual": 1550000.0,
+    "predicted": 1800938.75
+  },
+  {
+    "actual": 1236000.0,
+    "predicted": 883200.8125
+  },
+  {
+    "actual": 404000.0,
+    "predicted": 413293.59375
+  },
+  {
+    "actual": 1072000.0,
+    "predicted": 1111395.625
+  },
+  {
+    "actual": 328000.0,
+    "predicted": 273404.0
+  },
+  {
+    "actual": 1807000.0,
+    "predicted": 1893932.375
+  },
+  {
+    "actual": 530000.0,
+    "predicted": 500103.65625
+  },
+  {
+    "actual": 280000.0,
+    "predicted": 292582.90625
+  },
+  {
+    "actual": 555000.0,
+    "predicted": 592698.1875
+  },
+  {
+    "actual": 319000.0,
+    "predicted": 325851.34375
+  },
+  {
+    "actual": 507000.0,
+    "predicted": 455704.25
+  },
+  {
+    "actual": 383000.0,
+    "predicted": 392356.46875
+  },
+  {
+    "actual": 330000.0,
+    "predicted": 362136.125
+  },
+  {
+    "actual": 74000.0,
+    "predicted": 80328.4296875
+  },
+  {
+    "actual": 394000.0,
+    "predicted": 271864.375
+  },
+  {
+    "actual": 390000.0,
+    "predicted": 374735.21875
+  },
+  {
+    "actual": 949000.0,
+    "predicted": 810957.1875
+  },
+  {
+    "actual": 501000.0,
+    "predicted": 571682.625
+  },
+  {
+    "actual": 710000.0,
+    "predicted": 672599.8125
+  },
+  {
+    "actual": 592000.0,
+    "predicted": 359697.84375
+  },
+  {
+    "actual": 1292000.0,
+    "predicted": 1301069.25
+  },
+  {
+    "actual": 979000.0,
+    "predicted": 633813.0
+  },
+  {
+    "actual": 315000.0,
+    "predicted": 414714.21875
+  },
+  {
+    "actual": 716000.0,
+    "predicted": 926383.0
+  },
+  {
+    "actual": 450000.0,
+    "predicted": 456242.78125
+  },
+  {
+    "actual": 265000.0,
+    "predicted": 249781.734375
+  },
+  {
+    "actual": 579000.0,
+    "predicted": 615650.375
+  },
+  {
+    "actual": 463000.0,
+    "predicted": 491290.34375
+  },
+  {
+    "actual": 275000.0,
+    "predicted": 208516.78125
+  },
+  {
+    "actual": 443000.0,
+    "predicted": 521972.40625
+  },
+  {
+    "actual": 680000.0,
+    "predicted": 667806.0
+  },
+  {
+    "actual": 304000.0,
+    "predicted": 343534.25
+  },
+  {
+    "actual": 210000.0,
+    "predicted": 300092.78125
+  },
+  {
+    "actual": 628000.0,
+    "predicted": 682030.5625
+  },
+  {
+    "actual": 281000.0,
+    "predicted": 303752.875
+  },
+  {
+    "actual": 354000.0,
+    "predicted": 402007.90625
+  },
+  {
+    "actual": 951000.0,
+    "predicted": 926631.125
+  },
+  {
+    "actual": 449000.0,
+    "predicted": 809896.8125
+  },
+  {
+    "actual": 428000.0,
+    "predicted": 478646.625
+  },
+  {
+    "actual": 308000.0,
+    "predicted": 363434.125
+  },
+  {
+    "actual": 304000.0,
+    "predicted": 297412.9375
+  },
+  {
+    "actual": 241000.0,
+    "predicted": 265702.25
+  },
+  {
+    "actual": 261000.0,
+    "predicted": 207367.5
+  },
+  {
+    "actual": 663000.0,
+    "predicted": 735280.25
+  },
+  {
+    "actual": 910000.0,
+    "predicted": 818105.5625
+  },
+  {
+    "actual": 205000.0,
+    "predicted": 259260.546875
+  },
+  {
+    "actual": 387000.0,
+    "predicted": 347499.125
+  },
+  {
+    "actual": 300000.0,
+    "predicted": 313180.71875
+  },
+  {
+    "actual": 631000.0,
+    "predicted": 712846.375
+  },
+  {
+    "actual": 593000.0,
+    "predicted": 1140162.0
+  },
+  {
+    "actual": 570000.0,
+    "predicted": 610286.3125
+  },
+  {
+    "actual": 286000.0,
+    "predicted": 275637.8125
+  },
+  {
+    "actual": 647000.0,
+    "predicted": 650881.1875
+  },
+  {
+    "actual": 450000.0,
+    "predicted": 456294.78125
+  },
+  {
+    "actual": 822000.0,
+    "predicted": 785179.875
+  },
+  {
+    "actual": 366000.0,
+    "predicted": 333619.5625
+  },
+  {
+    "actual": 750000.0,
+    "predicted": 540584.9375
+  },
+  {
+    "actual": 365000.0,
+    "predicted": 218394.671875
+  },
+  {
+    "actual": 1126000.0,
+    "predicted": 1033122.875
+  },
+  {
+    "actual": 106000.0,
+    "predicted": 133220.71875
+  },
+  {
+    "actual": 289000.0,
+    "predicted": 256209.765625
+  },
+  {
+    "actual": 634000.0,
+    "predicted": 508013.40625
+  },
+  {
+    "actual": 186000.0,
+    "predicted": 160896.828125
+  },
+  {
+    "actual": 822000.0,
+    "predicted": 721335.0625
+  },
+  {
+    "actual": 540000.0,
+    "predicted": 601521.3125
+  },
+  {
+    "actual": 786000.0,
+    "predicted": 946657.75
+  },
+  {
+    "actual": 440000.0,
+    "predicted": 516812.53125
+  },
+  {
+    "actual": 271000.0,
+    "predicted": 305119.28125
+  },
+  {
+    "actual": 436000.0,
+    "predicted": 658896.125
+  },
+  {
+    "actual": 219000.0,
+    "predicted": 275283.40625
+  },
+  {
+    "actual": 500000.0,
+    "predicted": 699704.4375
+  },
+  {
+    "actual": 236000.0,
+    "predicted": 210318.59375
+  },
+  {
+    "actual": 370000.0,
+    "predicted": 378781.1875
+  },
+  {
+    "actual": 343000.0,
+    "predicted": 360154.03125
+  },
+  {
+    "actual": 685000.0,
+    "predicted": 535939.9375
+  },
+  {
+    "actual": 461000.0,
+    "predicted": 326753.71875
+  },
+  {
+    "actual": 380000.0,
+    "predicted": 376903.125
+  },
+  {
+    "actual": 663000.0,
+    "predicted": 835154.625
+  },
+  {
+    "actual": 372000.0,
+    "predicted": 419885.125
+  },
+  {
+    "actual": 428000.0,
+    "predicted": 307119.9375
+  },
+  {
+    "actual": 719000.0,
+    "predicted": 953953.1875
+  },
+  {
+    "actual": 541000.0,
+    "predicted": 504021.28125
+  },
+  {
+    "actual": 217000.0,
+    "predicted": 330705.1875
+  },
+  {
+    "actual": 1065000.0,
+    "predicted": 1278685.625
+  },
+  {
+    "actual": 606000.0,
+    "predicted": 556228.0625
+  },
+  {
+    "actual": 595000.0,
+    "predicted": 542697.875
+  },
+  {
+    "actual": 550000.0,
+    "predicted": 540574.1875
+  },
+  {
+    "actual": 288000.0,
+    "predicted": 315281.3125
+  },
+  {
+    "actual": 330000.0,
+    "predicted": 274844.5625
+  },
+  {
+    "actual": 350000.0,
+    "predicted": 362190.90625
+  },
+  {
+    "actual": 592000.0,
+    "predicted": 612329.6875
+  },
+  {
+    "actual": 414000.0,
+    "predicted": 554836.6875
+  },
+  {
+    "actual": 243000.0,
+    "predicted": 343186.5
+  },
+  {
+    "actual": 530000.0,
+    "predicted": 455886.6875
+  },
+  {
+    "actual": 609000.0,
+    "predicted": 656101.75
+  },
+  {
+    "actual": 430000.0,
+    "predicted": 469816.375
+  },
+  {
+    "actual": 1170000.0,
+    "predicted": 978750.25
+  },
+  {
+    "actual": 368000.0,
+    "predicted": 679928.1875
+  },
+  {
+    "actual": 236000.0,
+    "predicted": 283042.125
+  },
+  {
+    "actual": 638000.0,
+    "predicted": 772719.8125
+  },
+  {
+    "actual": 1258000.0,
+    "predicted": 844022.0
+  },
+  {
+    "actual": 420000.0,
+    "predicted": 474416.40625
+  },
+  {
+    "actual": 372000.0,
+    "predicted": 407438.71875
+  },
+  {
+    "actual": 668000.0,
+    "predicted": 579723.125
+  },
+  {
+    "actual": 518000.0,
+    "predicted": 581360.125
+  },
+  {
+    "actual": 782000.0,
+    "predicted": 840088.3125
+  },
+  {
+    "actual": 481000.0,
+    "predicted": 474448.375
+  },
+  {
+    "actual": 370000.0,
+    "predicted": 331326.21875
+  },
+  {
+    "actual": 320000.0,
+    "predicted": 386352.84375
+  },
+  {
+    "actual": 591000.0,
+    "predicted": 652457.25
+  },
+  {
+    "actual": 795000.0,
+    "predicted": 696597.875
+  },
+  {
+    "actual": 525000.0,
+    "predicted": 763358.9375
+  },
+  {
+    "actual": 744000.0,
+    "predicted": 1265852.25
+  },
+  {
+    "actual": 440000.0,
+    "predicted": 479322.3125
+  },
+  {
+    "actual": 655000.0,
+    "predicted": 469808.96875
+  },
+  {
+    "actual": 918000.0,
+    "predicted": 982466.125
+  },
+  {
+    "actual": 850000.0,
+    "predicted": 796754.375
+  },
+  {
+    "actual": 184000.0,
+    "predicted": 220199.390625
+  },
+  {
+    "actual": 880000.0,
+    "predicted": 849094.375
+  },
+  {
+    "actual": 486000.0,
+    "predicted": 564993.5625
+  },
+  {
+    "actual": 193000.0,
+    "predicted": 167670.09375
+  },
+  {
+    "actual": 501000.0,
+    "predicted": 505485.84375
+  },
+  {
+    "actual": 138000.0,
+    "predicted": 186444.6875
+  },
+  {
+    "actual": 793000.0,
+    "predicted": 756499.5
+  },
+  {
+    "actual": 508000.0,
+    "predicted": 508287.15625
+  },
+  {
+    "actual": 588000.0,
+    "predicted": 492950.78125
+  },
+  {
+    "actual": 781000.0,
+    "predicted": 837542.4375
+  },
+  {
+    "actual": 199000.0,
+    "predicted": 207088.421875
+  },
+  {
+    "actual": 623000.0,
+    "predicted": 607473.6875
+  },
+  {
+    "actual": 266000.0,
+    "predicted": 311968.125
+  },
+  {
+    "actual": 436000.0,
+    "predicted": 455346.84375
+  },
+  {
+    "actual": 750000.0,
+    "predicted": 555797.5625
+  },
+  {
+    "actual": 128000.0,
+    "predicted": 117388.0234375
+  },
+  {
+    "actual": 1190000.0,
+    "predicted": 965916.9375
+  },
+  {
+    "actual": 158000.0,
+    "predicted": 195446.296875
+  },
+  {
+    "actual": 523000.0,
+    "predicted": 480440.71875
+  },
+  {
+    "actual": 196000.0,
+    "predicted": 213895.578125
+  },
+  {
+    "actual": 1355000.0,
+    "predicted": 1024821.375
+  },
+  {
+    "actual": 426000.0,
+    "predicted": 368680.34375
+  },
+  {
+    "actual": 132000.0,
+    "predicted": 140811.875
+  },
+  {
+    "actual": 510000.0,
+    "predicted": 441168.75
+  },
+  {
+    "actual": 764000.0,
+    "predicted": 1138721.75
+  },
+  {
+    "actual": 341000.0,
+    "predicted": 358534.8125
+  },
+  {
+    "actual": 439000.0,
+    "predicted": 410393.875
+  },
+  {
+    "actual": 468000.0,
+    "predicted": 457914.46875
+  },
+  {
+    "actual": 369000.0,
+    "predicted": 408902.28125
+  },
+  {
+    "actual": 560000.0,
+    "predicted": 512640.09375
+  },
+  {
+    "actual": 216000.0,
+    "predicted": 384872.84375
+  },
+  {
+    "actual": 722000.0,
+    "predicted": 636401.125
+  },
+  {
+    "actual": 438000.0,
+    "predicted": 410538.40625
+  },
+  {
+    "actual": 350000.0,
+    "predicted": 355131.0
+  },
+  {
+    "actual": 275000.0,
+    "predicted": 290718.84375
+  },
+  {
+    "actual": 1054000.0,
+    "predicted": 910692.9375
+  },
+  {
+    "actual": 571000.0,
+    "predicted": 650116.375
+  },
+  {
+    "actual": 1085000.0,
+    "predicted": 883204.9375
+  },
+  {
+    "actual": 575000.0,
+    "predicted": 578777.75
+  },
+  {
+    "actual": 449000.0,
+    "predicted": 455293.3125
+  },
+  {
+    "actual": 236000.0,
+    "predicted": 204961.15625
+  },
+  {
+    "actual": 778000.0,
+    "predicted": 847980.6875
+  },
+  {
+    "actual": 281000.0,
+    "predicted": 364550.25
+  },
+  {
+    "actual": 497000.0,
+    "predicted": 617938.8125
+  },
+  {
+    "actual": 309000.0,
+    "predicted": 362190.90625
+  },
+  {
+    "actual": 499000.0,
+    "predicted": 538899.125
+  },
+  {
+    "actual": 316000.0,
+    "predicted": 464836.28125
+  },
+  {
+    "actual": 194000.0,
+    "predicted": 158346.953125
+  },
+  {
+    "actual": 263000.0,
+    "predicted": 284732.28125
+  },
+  {
+    "actual": 223000.0,
+    "predicted": 237780.859375
+  },
+  {
+    "actual": 680000.0,
+    "predicted": 723083.25
+  },
+  {
+    "actual": 250000.0,
+    "predicted": 250061.703125
+  },
+  {
+    "actual": 372000.0,
+    "predicted": 404907.90625
+  },
+  {
+    "actual": 342000.0,
+    "predicted": 371670.5
+  },
+  {
+    "actual": 792000.0,
+    "predicted": 855607.5
+  },
+  {
+    "actual": 499000.0,
+    "predicted": 465551.15625
+  },
+  {
+    "actual": 670000.0,
+    "predicted": 641160.125
+  },
+  {
+    "actual": 1692000.0,
+    "predicted": 1517996.0
+  },
+  {
+    "actual": 223000.0,
+    "predicted": 291754.34375
+  },
+  {
+    "actual": 283000.0,
+    "predicted": 288866.28125
+  },
+  {
+    "actual": 543000.0,
+    "predicted": 580021.8125
+  },
+  {
+    "actual": 546000.0,
+    "predicted": 527361.75
+  },
+  {
+    "actual": 316000.0,
+    "predicted": 308644.875
+  },
+  {
+    "actual": 461000.0,
+    "predicted": 403956.0625
+  },
+  {
+    "actual": 783000.0,
+    "predicted": 1042837.1875
+  },
+  {
+    "actual": 1000000.0,
+    "predicted": 1272600.0
+  },
+  {
+    "actual": 1699000.0,
+    "predicted": 1933945.25
+  },
+  {
+    "actual": 431000.0,
+    "predicted": 478212.34375
+  },
+  {
+    "actual": 346000.0,
+    "predicted": 305619.125
+  },
+  {
+    "actual": 479000.0,
+    "predicted": 462849.1875
+  },
+  {
+    "actual": 313000.0,
+    "predicted": 302979.6875
+  },
+  {
+    "actual": 850000.0,
+    "predicted": 676624.5
+  },
+  {
+    "actual": 226000.0,
+    "predicted": 204514.0625
+  },
+  {
+    "actual": 429000.0,
+    "predicted": 395735.9375
+  },
+  {
+    "actual": 1597000.0,
+    "predicted": 1889461.0
+  },
+  {
+    "actual": 2095000.0,
+    "predicted": 1921589.625
+  },
+  {
+    "actual": 1290000.0,
+    "predicted": 1286523.75
+  },
+  {
+    "actual": 726000.0,
+    "predicted": 875585.8125
+  },
+  {
+    "actual": 3400000.0,
+    "predicted": 3359700.25
+  },
+  {
+    "actual": 614000.0,
+    "predicted": 654334.0
+  },
+  {
+    "actual": 377000.0,
+    "predicted": 408885.03125
+  },
+  {
+    "actual": 974000.0,
+    "predicted": 887709.375
+  },
+  {
+    "actual": 510000.0,
+    "predicted": 699704.0
+  },
+  {
+    "actual": 116000.0,
+    "predicted": 184451.5625
+  },
+  {
+    "actual": 1084000.0,
+    "predicted": 1080197.25
+  },
+  {
+    "actual": 540000.0,
+    "predicted": 466770.5
+  },
+  {
+    "actual": 369000.0,
+    "predicted": 393568.1875
+  },
+  {
+    "actual": 521000.0,
+    "predicted": 516159.125
+  },
+  {
+    "actual": 2230000.0,
+    "predicted": 2728893.0
+  },
+  {
+    "actual": 160000.0,
+    "predicted": 186274.390625
+  },
+  {
+    "actual": 876000.0,
+    "predicted": 836283.875
+  },
+  {
+    "actual": 381000.0,
+    "predicted": 367751.78125
+  },
+  {
+    "actual": 201000.0,
+    "predicted": 205752.328125
+  },
+  {
+    "actual": 1270000.0,
+    "predicted": 961915.8125
+  },
+  {
+    "actual": 345000.0,
+    "predicted": 301312.78125
+  },
+  {
+    "actual": 412000.0,
+    "predicted": 556843.3125
+  },
+  {
+    "actual": 964000.0,
+    "predicted": 881058.5
+  },
+  {
+    "actual": 210000.0,
+    "predicted": 378895.9375
+  },
+  {
+    "actual": 1010000.0,
+    "predicted": 1022617.8125
+  },
+  {
+    "actual": 298000.0,
+    "predicted": 254602.171875
+  },
+  {
+    "actual": 1077000.0,
+    "predicted": 1036523.0625
+  },
+  {
+    "actual": 1244000.0,
+    "predicted": 1135585.875
+  },
+  {
+    "actual": 780000.0,
+    "predicted": 771729.8125
+  },
+  {
+    "actual": 1100000.0,
+    "predicted": 981834.9375
+  },
+  {
+    "actual": 238000.0,
+    "predicted": 308135.5
+  }
+]

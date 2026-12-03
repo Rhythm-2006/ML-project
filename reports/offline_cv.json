@@ -1,0 +1,46 @@
+{
+  "method": "Five-fold grouped cross-validation on original training pool only",
+  "candidates": [
+    {
+      "epochs": 40,
+      "learning_rate": 0.012,
+      "regularization": 0.004,
+      "CV_MAE": 117538.81639005712,
+      "CV_RMSE": 254827.1461101473,
+      "CV_R2": 0.7822811627478429
+    },
+    {
+      "epochs": 80,
+      "learning_rate": 0.012,
+      "regularization": 0.004,
+      "CV_MAE": 109332.27513469437,
+      "CV_RMSE": 251623.2034872147,
+      "CV_R2": 0.787327947522218
+    },
+    {
+      "epochs": 120,
+      "learning_rate": 0.008,
+      "regularization": 0.002,
+      "CV_MAE": 111567.54759052432,
+      "CV_RMSE": 249471.99376591996,
+      "CV_R2": 0.7912686718963685
+    },
+    {
+      "epochs": 80,
+      "learning_rate": 0.006,
+      "regularization": 0.01,
+      "CV_MAE": 113243.80325548451,
+      "CV_RMSE": 256928.72158724596,
+      "CV_R2": 0.7786060574593587
+    }
+  ],
+  "best": {
+    "epochs": 80,
+    "learning_rate": 0.012,
+    "regularization": 0.004,
+    "CV_MAE": 109332.27513469437,
+    "CV_RMSE": 251623.2034872147,
+    "CV_R2": 0.787327947522218
+  },
+  "note": "Diagnostic experiment only; original held-out test result and deployed model remain unchanged."
+}

@@ -1,0 +1,127 @@
+{
+  "tested_at": "2026-12-03T16:59:16.443096+00:00",
+  "version_sha256": "92463ddddad187ee91b08ae0f1c3e58d905379efd3c527b0ae3b1edaed49ccd9",
+  "model_sha256": "cf2897a4b46d99a016773faf29e1123f64998f5564609a588310c945bdf61571",
+  "method": "Direct HTTP handler invocation (no socket), real saved XGBoost pipeline and local data",
+  "cases": [
+    {
+      "id": "T01",
+      "scenario": "GET /",
+      "expected": "200 and named content",
+      "actual": "HTTP 200; expected content present=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T02",
+      "scenario": "GET /insights",
+      "expected": "200 and named content",
+      "actual": "HTTP 200; expected content present=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T03",
+      "scenario": "GET /performance",
+      "expected": "200 and named content",
+      "actual": "HTTP 200; expected content present=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T04",
+      "scenario": "GET /about",
+      "expected": "200 and named content",
+      "actual": "HTTP 200; expected content present=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T05",
+      "scenario": "Valid vehicle prediction",
+      "expected": "200; estimated price displayed",
+      "actual": "HTTP 200; result displayed=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T06",
+      "scenario": "Invalid brand = invalid",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T07",
+      "scenario": "Invalid variant = invalid",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T08",
+      "scenario": "Invalid year = 1900",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T09",
+      "scenario": "Invalid km = -1",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T10",
+      "scenario": "Invalid km = abc",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T11",
+      "scenario": "Invalid city = invalid",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T12",
+      "scenario": "Invalid fuel = invalid",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T13",
+      "scenario": "Invalid transmission = invalid",
+      "expected": "400; unable to predict",
+      "actual": "HTTP 400; error page=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T14",
+      "scenario": "Unknown route",
+      "expected": "404",
+      "actual": "HTTP 404",
+      "status": "PASS"
+    },
+    {
+      "id": "T15",
+      "scenario": "Empty POST",
+      "expected": "400",
+      "actual": "HTTP 400",
+      "status": "PASS"
+    },
+    {
+      "id": "T16",
+      "scenario": "Grouped split",
+      "expected": "2,521/631; no overlap",
+      "actual": "2521 train / 631 test; 0 shared signatures",
+      "status": "PASS"
+    },
+    {
+      "id": "T17",
+      "scenario": "Saved model prediction",
+      "expected": "Finite nonnegative INR prediction",
+      "actual": "INR 263,463; finite=True",
+      "status": "PASS"
+    }
+  ]
+}

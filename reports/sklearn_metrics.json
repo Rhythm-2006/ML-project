@@ -1,0 +1,72 @@
+{
+  "validation": {
+    "Dummy": {
+      "MAE": 305209.04447587614,
+      "RMSE": 564016.7404850849,
+      "R2": -0.06833910447574439,
+      "params": {}
+    },
+    "Ridge Linear Regression": {
+      "MAE": 116254.29737025448,
+      "RMSE": 233993.45068990433,
+      "R2": 0.8047575817192364,
+      "params": {
+        "model__alpha": 0.1
+      }
+    },
+    "Decision Tree": {
+      "MAE": 126461.45018073237,
+      "RMSE": 245708.10531723275,
+      "R2": 0.797048082621656,
+      "params": {
+        "model__min_samples_leaf": 2,
+        "model__max_depth": null
+      }
+    },
+    "Random Forest": {
+      "MAE": 97273.42124783908,
+      "RMSE": 206203.5675367095,
+      "R2": 0.8580842395505363,
+      "params": {
+        "model__min_samples_leaf": 1,
+        "model__max_depth": null
+      }
+    },
+    "Gradient Boosting": {
+      "MAE": 93039.21708665902,
+      "RMSE": 192549.54657161998,
+      "R2": 0.875495423789601,
+      "params": {
+        "model__n_estimators": 200,
+        "model__max_depth": 5
+      }
+    },
+    "XGBoost": {
+      "MAE": 88265.70240000478,
+      "RMSE": 188409.17935647286,
+      "R2": 0.8809641247147614,
+      "params": {
+        "model__n_estimators": 300,
+        "model__max_depth": 6,
+        "model__learning_rate": 0.1
+      }
+    }
+  },
+  "selected": "XGBoost",
+  "test": {
+    "MAE": 80949.28524910857,
+    "RMSE": 143632.611536223,
+    "R2": 0.92881735009483
+  },
+  "quality": {
+    "raw_rows": 3152,
+    "clean_rows": 3152,
+    "duplicates": 0,
+    "rejected": 0
+  },
+  "sizes": {
+    "training": 2521,
+    "test": 631
+  },
+  "method": "5-fold grouped cross-validation"
+}

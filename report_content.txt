@@ -1,0 +1,154 @@
+﻿# COVER
+USED CAR PRICE PREDICTION USING MACHINE LEARNING
+AutoValue
+Machine Learning Project Report
+Submitted by
+Rhythmpreet Singh (1024170301)
+Navdeep Jain (1024170082)
+Subgroup: 3Q13
+December 2026
+===PAGE===
+# Abstract
+The valuation of a used automobile is a regression problem influenced by its manufacturing year, manufacturer, model, usage and other characteristics. Manual appraisal requires considerable knowledge of the market and may lead to inconsistent estimates. This project presents AutoValue, a machine learning system that predicts the final advertised price of used vehicles using the Cars24 dataset supplied for the project.
+The original dataset contains 3,152 listings from 11 brands and 15 cities. The preprocessing stage extracts the final listed price in Indian rupees, converts kilometre strings into numeric features, derives vehicle model names from variant descriptions and handles missing categories. The EMI field is excluded because it is directly related to the target price and would cause information leakage. Categorical features are encoded within a reusable preprocessing pipeline.
+Five main regression approaches are compared: regularized linear regression, decision tree regression, random forest regression, gradient boosting regression and XGBoost. A median baseline is also evaluated internally. A grouped 80:20 train-test split reserves 631 records for final evaluation, while five-fold grouped cross-validation on the training pool is used for hyperparameter selection. The final model is selected using cross-validation mean absolute error.
+XGBoost achieved the lowest cross-validation MAE of INR 88,266 and an R-squared score of 0.8810. On the held-out test set, it attained an R-squared score of 0.9288, MAE of INR 80,949 and RMSE of INR 143,633. The model is integrated into a local web application with prediction, dataset insights and model evaluation pages. The findings show that ensemble learning can estimate historical listing prices effectively, although the results do not guarantee actual transaction prices or future market accuracy.
+Keywords: Used car valuation, regression, XGBoost, cross-validation, machine learning, feature importance.
+===PAGE===
+# 1. Introduction
+## 1.1 Background and motivation
+Used vehicles provide an alternative to purchasing new automobiles. Unlike new vehicles whose advertised prices may be standardized by model and trim, the advertised value of a used automobile depends on a combination of specification, age, usage and market conditions. Two vehicles from the same manufacturer may have substantially different prices because of differences in model year, variant, fuel, transmission and distance travelled. Location can also influence the price through differences in demand and supply.
+A buyer attempting to compare listings may need to inspect numerous vehicles and reconcile differences in specifications. Sellers face a similar difficulty in establishing an appropriate asking price. A simple average cannot account for the interactions between these attributes. A model trained from past listings provides an alternative: it estimates price conditional on known vehicle details. Its value is consistency and reproducibility, rather than replacing a professional inspection or negotiation.
+Machine learning provides techniques for discovering relationships between numerical and categorical inputs and a continuous target. For this project, the target is the final advertised selling price in Indian rupees. The system studies historical listing data and compares several supervised regression algorithms before selecting the most suitable model.
+## 1.2 Problem statement
+The central problem is to estimate an advertised used-car price from readily available vehicle characteristics. Price relationships may be nonlinear; for example, manufacturing year may interact with brand and vehicle model, while the effect of kilometres travelled can depend on the type of vehicle. An appropriate regression method should capture these interactions without losing its ability to generalize to unseen listings.
+The task is formulated as learning a function f(x) that maps a vehicle feature vector x to a predicted price. With n observed listings and corresponding prices, the objective is to minimize prediction error on data that were not used to fit or tune the model. The output is an estimate in INR rather than a class label.
+===PAGE===
+# 1. Introduction (continued)
+## 1.3 Project objectives
+The first objective is to transform inconsistent raw listing data into a reproducible, structured dataset. A second objective is to examine the distribution of vehicle prices and understand the relationships among model year, manufacturer, fuel type, mileage and other available attributes. A third objective is to implement and compare five supervised regression techniques using a consistent evaluation protocol.
+A fourth objective is to select the best model using training-only cross-validation and evaluate its performance on held-out records. Finally, the project aims to deploy the trained pipeline in a simple application that accepts vehicle details and returns a price estimate, while exposing model performance and explanatory visualizations.
+## 1.4 Scope
+The dataset supplied for implementation is Cars24_Used_Cars_Raw_Data.csv. It differs from the CarDekho dataset originally mentioned in the proposal. Consequently, engine displacement, maximum power, torque, seats and owner count are not available and are not used. The available predictors are brand, derived model, variant, manufacturing year, kilometres driven, city, fuel and transmission.
+The analysis covers historical advertised listing prices from the supplied records. It does not estimate loan affordability, insurance costs, vehicle condition, verified sale value or real-time market prices. The model cannot directly account for accident history, maintenance records or changes in the market since the unknown scrape date. The system is intended as an academic demonstration and a comparative price-estimation tool.
+## 1.5 Organization of the report
+Chapter 2 reviews prior work on used-car valuation and regression ensembles. Chapter 3 describes requirements, proposed architecture and workflow. Chapter 4 discusses the dataset and experimental methodology. Chapter 5 presents implementation, results and model interpretation. The final chapter summarizes the outcome and identifies opportunities for future improvement.
+===PAGE===
+# 2. Literature review
+## 2.1 Machine learning for used-car valuation
+Pudaruth (2014) investigated supervised methods for estimating used-car prices from newspaper listings in Mauritius. The study compared linear regression, nearest-neighbour, naive Bayes and tree-based approaches, illustrating both the feasibility of prediction and the difficulty of achieving consistently accurate valuation across heterogeneous vehicles. Its relevance to AutoValue lies in the use of historical listing attributes and a comparative modelling approach [1].
+Automobile price datasets vary by country, time, available variables, market segment and collection process. Numerical results from one study cannot be transferred directly to another dataset. The choice of features and test protocol must reflect the intended application. In this project, the supplied Cars24 data contain different attributes from the original research context, so empirical performance is calculated independently.
+## 2.2 Linear regression and decision trees
+Multiple linear regression approximates the target as a weighted sum of input features. After categorical encoding, different brands or models can have corresponding coefficients. Ridge regression adds a penalty on squared coefficients, reducing the tendency of a high-dimensional model to assign unstable weights. AutoValue displays this regularized model as Linear Regression, while retaining its Ridge implementation in the technical documentation.
+A decision tree divides the input space into regions through successive tests on attributes. Each terminal leaf produces a numeric prediction, usually based on targets within the region. Trees are useful for learning nonlinear relationships and interactions without an explicit equation for each relationship. However, highly flexible trees may follow variations peculiar to the training data. Maximum depth and minimum samples per leaf regulate this complexity.
+===PAGE===
+# 2. Literature review (continued)
+## 2.3 Ensemble regression methods
+Breiman introduced Random Forests as an ensemble of randomized tree predictors. The method combines predictions from many trees, reducing sensitivity to any individual tree. Random sampling and diversification of the trees are central to its design [2]. In AutoValue, Random Forest uses 150 estimators, with depth and leaf-size parameters selected by validation.
+Friedman presented a gradient-boosting framework that builds an additive prediction function through iterative improvement. Later learners correct the errors or loss gradients of the existing ensemble [3]. A learning rate, the number of estimators and tree depth control the capacity of a boosting model.
+Chen and Guestrin introduced XGBoost as a scalable tree-boosting system, emphasizing efficient tree learning and support for sparse data [4]. XGBoost is relevant to this project because one-hot encoding produces many categorical indicators and interactions between vehicle attributes can be nonlinear. It also provides regularization controls that help manage model complexity.
+## 2.4 Research gap and project contribution
+The literature establishes that both simpler regression methods and ensembles can be useful for heterogeneous price data. However, the best method depends on the specific dataset and the evaluation design. AutoValue addresses this gap by fitting multiple approaches under the same split and cross-validation conditions, eliminating the directly price-related EMI input and saving a reusable pipeline for prediction.
+The project additionally compares training, validation and test scores, rather than reporting a single performance number. It uses residual plots and permutation-based importance to help interpret the selected model. These analyses support a transparent demonstration while acknowledging that model associations do not establish causal relationships.
+===PAGE===
+# 3. System analysis and design
+## 3.1 Existing system and limitations
+A conventional manual valuation workflow typically involves comparing advertisements, reviewing vehicle specifications and applying personal judgement to depreciation and usage. Such a process may be time consuming and inconsistent because available listings differ in specification and the weight assigned to each feature may be subjective. A single fixed depreciation formula is insufficient for relationships that vary by model or vehicle segment.
+AutoValue proposes an automated workflow that learns the relationship between listed features and advertised price directly from historical data. The objective is to provide a repeatable estimate when the available details are supplied. A manual inspection or assessment remains necessary for factors absent from the dataset.
+## 3.2 Functional requirements
+The application must accept a valid brand, variant, city, model year, kilometre reading, fuel and transmission category. It must associate the variant with its derived model, validate numerical ranges, and transform input into the same feature schema used during training. The system must load the saved prediction pipeline and display a nonnegative price in INR and lakhs.
+The application must also present dataset statistics and model-evaluation results. A performance view contains validation MAE, RMSE and R-squared scores; training and held-out testing results; feature importance; actual versus predicted and residual plots. An About page communicates the academic purpose and limitations.
+## 3.3 Non-functional requirements
+Reproducibility is achieved through saved parameters and a deterministic data split with random seed 42. Reliability requires validation of invalid inputs, preservation of the original dataset and a consistent preprocessing pipeline. Usability requires legible controls, clearly labelled results and responsive layout. The application runs locally without requiring an external database or sending vehicle inputs to a remote service.
+===PAGE===
+# 3. System analysis and design (continued)
+## 3.4 Proposed system architecture
+The proposed architecture separates model development from application inference. During development, the raw CSV is cleaned, grouped records are split, preprocessing and regression models are fit, and the selected pipeline is serialized. During inference, the interface validates the user's input, derives the required model attribute and passes it to the saved pipeline. Results are rendered as an estimated advertised price.
+@ARCH
+Figure 3.1. AutoValue system architecture. Source: Project implementation.
+The modular architecture reduces duplication between training and prediction. The pipeline includes both the preprocessing transformer and the estimator so that categorical encoding and numeric scaling are consistent. Unknown categories are handled by the fitted encoder rather than causing the application to invent feature values.
+The saved model is loaded by the application when conventional training artifacts exist. The earlier dependency-free model is retained for reproducibility as a fallback, but the final system uses the XGBoost pipeline. The raw dataset and evaluation outputs are stored separately from the code to preserve traceability.
+===PAGE===
+# 3. System analysis and design (continued)
+## 3.5 Software requirements
+@SOFTWARE
+The Python virtual environment isolates project packages from the operating system. Scikit-learn provides preprocessing, regression estimators and the cross-validation search. XGBoost supplies the final boosting estimator, and Joblib serializes the complete fitted pipeline. Pandas and NumPy provide structured data and numerical operations. The application uses Python's built-in HTTP server and HTML, CSS and JavaScript for its interface.
+## 3.6 Workflow and validation
+1. Read the original Cars24 CSV and normalize price and kilometre fields.
+2. Construct the feature matrix and target while excluding EMI.
+3. Group identical feature signatures and split into training and held-out test sets.
+4. Fit preprocessing inside five-fold cross-validation for each candidate model.
+5. Select the minimum-validation-MAE configuration, refit and evaluate on the test set.
+6. Save the selected model, diagnostic results and visualizations; integrate the model into the local application.
+7. Validate user inputs and run automated tests for pages, prediction, all brands and malformed values.
+The implementation separates data preparation, training, diagnostics and user-facing code. The model is evaluated without using the final test set to choose hyperparameters.
+===PAGE===
+# 4. Dataset description and methodology
+## 4.1 Dataset description
+The Cars24 CSV supplied for this project contains 3,152 used-car listings, nine original attributes, 11 brands and 15 cities. Manufacturing years range from 2008 to 2025. The advertised prices range from INR 59,000 to INR 8,500,000 after conversion to rupees. The dataset has heterogeneous categorical descriptions, kilometre strings with commas and units, and price strings that sometimes show an original and discounted price.
+@FIELDS
+Table 4.1. Original dataset attributes and their role in modelling.
+The target is the final advertised price rather than a verified transaction price. The source file does not include the date of collection or complete mechanical and ownership history. The feature set is therefore limited to the available listing information.
+===PAGE===
+# 4. Dataset description and methodology (continued)
+## 4.2 Data cleaning and exploratory analysis
+The price parser extracts the last lakh-denominated amount when more than one price appears in a listing. This prevents the original strike-through amount from being mistaken for the final listed price. The value is multiplied by 100,000 to obtain INR. The kilometre field is converted to a numeric distance by removing commas and unit characters. Brand, variant and categorical values are normalized, and a model label is extracted heuristically from the variant.
+Missing fuel entries are represented by the category Unknown. Exact duplicate rows are checked and removed when present. The quality report records 3,152 retained rows, zero exact duplicates and zero rejected rows. EMI is excluded because financing payments depend on price and would leak information about the prediction target.
+@BRAND
+Figure 4.1. Listing counts by brand in the supplied dataset.
+Exploratory analysis includes price distribution, model year versus price, kilometres versus price and average price by fuel category. The variety of vehicle brands and years motivates comparing both linear and nonlinear methods. The observed associations are descriptive and cannot establish causal effects.
+===PAGE===
+# 4. Dataset description and methodology (continued)
+## 4.3 Preprocessing and feature engineering
+The conventional pipeline uses a column transformer. The categorical columns (brand, model, variant, city, fuel and transmission) are one-hot encoded with unknown categories ignored and infrequent categories grouped. Manufacturing year and kilometres are standardized. These transformations are fit within training folds so that validation rows cannot influence preprocessing parameters.
+## 4.4 Experimental design
+The original 3,152 rows are split into 2,521 training records (approximately 80%) and 631 held-out test records (approximately 20%). Identical feature signatures remain in the same split. Within the training pool, GroupKFold divides the data into five folds; each iteration trains on four folds and validates on the remaining fold. Hyperparameters are compared by the mean of validation MAE across the folds.
+Each candidate is trained using the same training pool. The best configuration for each model is chosen by cross-validation. The final winner is selected using minimum cross-validation MAE, not the held-out test results. All models are subsequently evaluated on the reserved test set for descriptive comparison.
+## 4.5 Evaluation metrics
+Mean absolute error (MAE) is the average absolute difference between observed and predicted prices. It is measured in INR and provides an intuitive magnitude of prediction error.
+Root mean squared error (RMSE) is the square root of the mean of squared prediction errors. Larger errors receive greater weight, making this metric sensitive to inaccurate estimates of expensive vehicles.
+The coefficient of determination, R-squared, compares residual squared error with the variation around the mean target. A higher R-squared indicates stronger explained variation; it is not an accuracy percentage for a classification task.
+===PAGE===
+# 5. Implementation and result
+## 5.1 Implementation details
+The project uses a modular Python structure. The data.py module loads and cleans the dataset, produces numeric values and implements the grouped split. The train.py module builds the preprocessing pipeline, fits the candidate models and performs grouped cross-validation with randomized parameter search. The diagnostics.py module reproduces fixed configurations and measures training and held-out performance. The complete selected pipeline is stored in models/best_model.joblib.
+The primary candidate models are regularized Linear Regression, Decision Tree, Random Forest, Gradient Boosting and XGBoost. A median baseline is calculated internally to establish a simple reference. Regularized linear regression uses an optimized Ridge penalty; tree methods use selected depth and leaf parameters; boosting methods use the number of estimators and other relevant parameters.
+@PARAMS
+Table 5.1. Selected hyperparameters from training-only cross-validation.
+The final XGBoost configuration uses 300 boosting estimators, a maximum tree depth of six and a learning rate of 0.1. The fitted model is retained unchanged after selection. The offline linear-regression experiment is a historical diagnostic, not the final model.
+===PAGE===
+# 5. Implementation and result (continued)
+## 5.2 Model evaluation
+@RESULTS
+Table 5.2. Final model comparison. All scores are R-squared percentages; errors are in INR.
+XGBoost recorded the lowest mean validation MAE (INR 88,266) and achieved the strongest held-out R-squared of 92.88%. Its test MAE is INR 80,949 and RMSE is INR 143,633. These results describe error on 631 reserved records. The higher test R-squared relative to mean validation R-squared can arise from differences in the test and fold target distributions; it does not establish that the model will achieve the same performance in the future.
+@COMPARE
+Figure 5.1. Training, cross-validation and test R-squared for five main models.
+The XGBoost training score is 98.53%, whereas mean cross-validation is 88.10%. The 10.43 percentage-point gap suggests potential overfitting. Decision Tree shows a larger training-to-validation gap. The selected model remains preferable by the original selection criterion; any additional tuning should use training-only validation and new independent data for confirmation.
+===PAGE===
+# 5. Implementation and result (continued)
+## 5.3 Feature importance and error interpretation
+@IMPORTANCE
+Figure 5.2. Training-set permutation importance for XGBoost (increase in MAE in INR).
+Model year, brand and derived vehicle model are the strongest features by the implemented permutation-importance measure. Shuffling the manufacturing year increases the training MAE by approximately INR 253,008. Importance is an association diagnostic rather than proof of causality; correlated attributes may share information and the computed values describe the fitted training data.
+@RESIDUAL
+Figure 5.3. Held-out prediction scatter and residual analysis.
+The scatter plot compares predicted and observed prices against a perfect-prediction diagonal. The residual plot shows actual minus predicted price, where a positive residual means underprediction. Both include all 631 test records. The local web application presents these diagnostics along with the predictor, dataset insights and About pages. Nine automated tests verify cleaning, split isolation, saved predictions, brand coverage, invalid inputs and generated page content. The existing site was observed in Chrome; the updated diagnostics were verified programmatically.
+===PAGE===
+# Conclusion and future scope
+## Conclusion
+AutoValue demonstrates the application of supervised regression to used-car listing price estimation. The project processes 3,152 historical Cars24 listings, constructs a reusable preprocessing pipeline, trains multiple regression approaches and compares them through grouped five-fold cross-validation. Price information contained in the EMI attribute is excluded to prevent target leakage, and a separate held-out set is reserved for evaluation.
+XGBoost provides the best validation MAE among the trained models. With the selected configuration, its final test R-squared is 0.9288, MAE is INR 80,949 and RMSE is INR 143,633. The observed results support the usefulness of nonlinear ensembles for the supplied dataset. The saved pipeline powers a local web interface that provides estimates from vehicle specifications and makes the evaluation results accessible.
+The results must be interpreted in context. The target is an advertised price, not a completed transaction. The dataset lacks vehicle condition, accident history, ownership history and scrape date. The training-validation performance gap suggests that generalization can be improved. A model prediction should therefore be treated as a comparative estimate rather than a definitive appraisal.
+## Future scope
+Future work may incorporate verified transaction records, collection dates, observations from additional regions, maintenance history and vehicle condition. Time-based or source-separated evaluation would better assess the impact of market changes. Model updates should be evaluated on fresh independent records rather than repeatedly tuning against the current test set.
+Further experiments could examine alternative categorical encodings, target transformations, regularization, CatBoost or LightGBM, and uncertainty estimation. An expanded application might provide a prediction range, category-specific error summaries and automatic monitoring for unseen vehicle variants. These improvements would develop the system beyond the scope of the academic prototype.
+===PAGE===
+# References
+[1] Pudaruth, Sameerchand. 2014. Predicting the Price of Used Cars Using Machine Learning Techniques. International Journal of Information & Computation Technology 4(7), 753–764. https://ripublication.com/irph/ijict_spl/ijictv4n7spl_17.pdf
+[2] Breiman, Leo. 2001. Random Forests. Machine Learning 45, 5–32. https://doi.org/10.1023/A:1010933404324
+[3] Friedman, Jerome H. 2001. Greedy Function Approximation: A Gradient Boosting Machine. The Annals of Statistics 29(5), 1189–1232. https://doi.org/10.1214/aos/1013203451
+[4] Chen, Tianqi, and Carlos Guestrin. 2016. XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, 785–794. https://doi.org/10.1145/2939672.2939785
+[5] Cars24 used-car listing data. Cars24_Used_Cars_Raw_Data.csv (dataset supplied for this project; original collection date unspecified).
+[6] AutoValue project implementation. Source files: src/data.py, src/train.py, src/diagnostics.py, app.py and notebooks/car_price_workflow.ipynb. Internal project materials.
+[7] AutoValue project evaluation. Reports: reports/data_quality.json, reports/sklearn_metrics.json, reports/sklearn_predictions.json and reports/final_diagnostics.json. Internal experiment outputs; December 2026.
